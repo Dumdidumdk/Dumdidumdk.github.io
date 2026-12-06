@@ -1,8 +1,8 @@
 {
-  "version": "1.5.1",
-  "url": "https://dumdidumdk.github.io/apps/servermester/ServerMester-1.5.1.exe",
-  "sha256": "52db2118c31607548228b888e9f6c53dcdf864c8a62371cec2af2b34daad376c",
-  "noter": "• Nyt: Wreckfest-server (racerspil, port 33540)",
-  "sig": "OVLvZQrUP5jUJTqeAqbx6a98MGAFqZSHW0LdsyPXGrnHqC2mWbXA+4k8F8muOXPl5tAOmeBZ1FtOQYjz2U73DYZNLj8+BXYloDKn2XB9x6pj8z4xRCVw7GBnOdNK3VQLoG9A7hQjvZ2gb+jk8/iNgOezZEEudK8pEPqkUUmDPXJXbb2mZ3HkyRkQStXsmkQUBTFJD6lCvV45o/bsDz+oUTBxVF7AQGltOwAs0ng9wtMsOuEv3OT5ERQ2p4HGrGKpnmPuSlE9jqWosKE0tIOnUgawk4RvYONF6ULjHyjsbiT/P8nlma4vwxSxRe6dD8PZ6C/ZKt8lpdioZxnGPDftoA==",
+  "version": "1.5.2",
+  "url": "https://dumdidumdk.github.io/apps/servermester/ServerMester-1.5.2.exe",
+  "sha256": "c4b0a8d9ed3d8ec3225b30f5427598f16f6ada521e0cbb2a7b4116c5b038ae91",
+  "noter": "• Nyt: Wreckfest-server (racerspil, port 33540), indstillinger udfyldes automatisk",
+  "sig": "afn97KJ4cxPufC/kgUAnWx74Jfk2MvmSngp3YIP/Hfb42jPDLI+n3BcgPIkSuLVhweS6qBXCeAXBB9lxPYLIjRQU60+Piw3nmYlgXk3NuY8P0D8PMh/XlS02GC68RGDRre8Fz3eB4na5N1smMu1yTRKqSyzMdBI0yiCmorsrcg7B+vkv3C2zRR9qucRWjlRAMUjUbljyadC0HkdFQ2jlWeh8msa1WvEJY8RcCRxSCtJSaXL2y0m8GJTcK8CcY2qF4jLbZDdXf3Av/JIcDcNV1RRHOxfH6Jn/LE+shrk9sUKFBkZeQKK8gtV0LVQ9bVMfbgg+OYfo2wz53r4jMpjnPg==",
   "dato": "2026-12-06"
 }
